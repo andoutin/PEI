@@ -1,1 +1,46 @@
+payload:
+  # 核心主域与服务
+  - +.google.com
+  - +.gmail.com
+  - +.googlemail.com
+  - +.goo.gl
+  - +.g.co
+  - +.g.page
 
+  # AI / Gemini 专属非 .google.com 顶级域
+  - +.ai.google.dev
+  - +.deepmind.com
+  - +.deepmind.google
+  - +.notebooklm.google
+  - +.gemini.google.com
+  - +.withgoogle.com
+  - +.kaggle.com
+
+  # 底层 API、静态资源、CDN 与 Google Play
+  - +.googleapis.com
+  - +.gstatic.com
+  - +.googleusercontent.com
+  - +.ggpht.com
+  - +.gvt1.com
+  - +.gvt2.com
+  - +.gvt3.com
+  - +.xn--ngstr-lra8j.com
+  - +.android.com
+  - +.google-analytics.com
+  - +.googletagmanager.com
+  - +.googlesyndication.com
+  - +.doubleclick.net
+  - +.recaptcha.net
+  - +.pki.goog
+
+  # Chrome、云服务与开发平台
+  - +.chrome.com
+  - +.chromium.org
+  - +.appspot.com
+  - +.firebaseio.com
+  - +.firebase.com
+  - +.blogger.com
+  - +.blogspot.com
+  - +.tensorflow.org
+  - +.golang.org
+  - +.go.dev
