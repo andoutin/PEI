@@ -1,7 +1,7 @@
 payload:
   # === 1. Google 服务 ===
   - +.gstatic.com
-  - +.gemini.google.com
+  - +.google.com
   - +.googleapis.cn
   - +.googleusercontent.com
   - +.google-analytics.com
